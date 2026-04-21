@@ -1,0 +1,53 @@
+.flexCenter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#cardSection {
+  display: grid;
+}
+
+.card {
+  width: 25dvw;
+  max-height: 40dvh;
+  background-color: #7676ca;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-around;
+}
+
+.cardTitle {
+  min-width: 70%;
+  background-color: beige;
+}
+
+.cardCost {
+  background-color: skyblue;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 100px;
+}
+
+.cardImg {
+  
+}
+
+.cardStatLine {
+  display: flex;
+  justify-content: space-between;
+}
+
+.cardAtk {
+  background-color: #ff4d4d;
+  min-width: 2rem;
+  min-height: 2rem;
+}
+
+.cardHP {
+  background-color: greenyellow;
+  min-width: 2rem;
+  min-height: 2rem;
+}
