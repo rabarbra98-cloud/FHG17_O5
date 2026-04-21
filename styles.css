@@ -4,13 +4,26 @@
   align-items: center;
 }
 
+
+
+#cardForm {
+  display: flex;
+}
+
+
 #cardSection {
   display: grid;
+  align-items: center;
+  grid-template-columns: 33dvw 33dvw 33dvw;
 }
 
 .card {
-  width: 25dvw;
-  max-height: 40dvh;
+  width: 75%;
+  justify-self: center;
+  min-height: fit-content;
+  max-height: 60dvh;
+  margin-top: 5rem;
+  margin-bottom: 5rem;
   background-color: #7676ca;
 }
 
@@ -32,22 +45,35 @@
 }
 
 .cardImg {
-  
+  display: flex;
+  justify-self: center;
+  max-width: 90%;
+  max-height: 30dvh;
+}
+
+.cardDescription {
+  background-color: beige;
+  display: flex;
+  justify-self: center;
+  text-align: center;
 }
 
 .cardStatLine {
   display: flex;
   justify-content: space-between;
+  margin: 1rem;
 }
 
 .cardAtk {
   background-color: #ff4d4d;
   min-width: 2rem;
   min-height: 2rem;
+  border-radius: 8px;
 }
 
 .cardHP {
   background-color: greenyellow;
   min-width: 2rem;
   min-height: 2rem;
+  border-radius: 8px;
 }
