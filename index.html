@@ -11,10 +11,10 @@
     <header>
     </header>
     <main>
-      <section class="hero">
-        <form id="cardForm">
-          <label for="titleInput">Navngi kortet ditt</label>
-          <div class="inputWrapper">
+      <section class="hero flexCenter">
+        <form id="cardForm" class="heroCard">
+          <div class="inputWrapper cardTitle">
+            <label for="titleInput">Navngi kortet ditt</label>
             <input 
               type="text"
               name="titleInput"
@@ -22,8 +22,8 @@
               class="inputForm"
               placeholder="Elemental of example">
           </div>
-          <label for="costInput">Hvor dyrt er kortet å spille?</label>
-          <div class="inputWrapper">
+          <div class="inputWrapper cardCost">
+            <label for="costInput">Hvor dyrt er kortet å spille?</label>
             <input 
               type="text"
               name="costInput"
@@ -31,16 +31,16 @@
               class="inputForm"
               placeholder="4">
           </div>
-          <label for="imgInput">Lim inn en bildelenke</label>
           <div class="inputWrapper">
+            <label for="imgInput">Lim inn en bildelenke</label>
             <input 
               type="text"
               name="imgInput"
               id="imgInput"
               class="inputForm">
           </div>
-          <label for="descriptionInput">Beskriv kortets effekter eller identitet</label>
-          <div class="inputWrapper">
+          <div class="inputWrapper cardDescription">
+            <label for="descriptionInput">Beskriv kortets effekter eller identitet</label>
             <input 
               type="text"
               name="descriptionInput"
@@ -48,8 +48,8 @@
               class="inputForm"
               placeholder="This creature is cool">
           </div>
-          <label for="atkInput">Hvor mye skade gjør kortet?</label>
-          <div class="inputWrapper">
+          <div class="inputWrapper cardAtk">
+            <label for="atkInput">Hvor mye skade gjør kortet?</label>
             <input 
               type="text"
               name="atkInput"
@@ -57,8 +57,8 @@
               class="inputForm"
               placeholder="5">
           </div>
-          <label for="hpInput">Hvor mye liv har kortet?</label>
-          <div class="inputWrapper">
+          <div class="inputWrapper cardHP">
+            <label for="hpInput">Hvor mye liv har kortet?</label>
             <input 
               type="text"
               name="hpInput"
@@ -67,6 +67,7 @@
               placeholder="3">
           </div>
         </form>
+        <button type="submit" id="submitButton">Lag kort</button>
       </section>
       <div id="cardSection">
         <div class="card">
@@ -86,56 +87,7 @@
             <p class="cardHP flexCenter">Z</p>
           </div>
         </div>
-        <div class="card">
-          <div class="cardHeader">
-            <p class="cardTitle flexCenter">Example</p>
-            <p class="cardCost flexCenter">X</p>
-          </div>
-          <img class="cardImg" src="example.jpg" alt="" />
-          <p class="cardDescription">
-            Lorem ipsum dolor sit amet, consectetur adipisicing elit.
-            Repellendus rem est expedita, error a incidunt obcaecati sunt quo
-            harum voluptatem dolor ex. Illo eveniet eum soluta veniam eligendi
-            nemo. Totam.
-          </p>
-          <div class="cardStatLine">
-            <p class="cardAtk flexCenter">Y</p>
-            <p class="cardHP flexCenter">Z</p>
-          </div>
-        </div>
-        <div class="card">
-          <div class="cardHeader">
-            <p class="cardTitle flexCenter">Example</p>
-            <p class="cardCost flexCenter">X</p>
-          </div>
-          <img class="cardImg" src="example.jpg" alt="" />
-          <p class="cardDescription">
-            Lorem ipsum dolor sit amet, consectetur adipisicing elit.
-            Repellendus rem est expedita, error a incidunt obcaecati sunt quo
-            harum voluptatem dolor ex. Illo eveniet eum soluta veniam eligendi
-            nemo. Totam.
-          </p>
-          <div class="cardStatLine">
-            <p class="cardAtk flexCenter">Y</p>
-            <p class="cardHP flexCenter">Z</p>
-          </div>
-        </div>
-        <div class="card">
-          <div class="cardHeader">
-            <p class="cardTitle flexCenter">Example</p>
-            <p class="cardCost flexCenter">X</p>
-          </div>
-          <img class="cardImg" src="example.jpg" alt="" />
-          <p class="cardDescription">
-            Lorem ipsum dolor sit amet, consectetur adipisicing elit.
-            Repellendus rem est expedita, error a incidunt obcaecati sunt quo
-            harum voluptatem dolor ex. Illo eveniet eum soluta veniam eligendi
-            nemo. Totam.
-          </p>
-          <div class="cardStatLine">
-            <p class="cardAtk flexCenter">Y</p>
-            <p class="cardHP flexCenter">Z</p>
-          </div>
+        
         </div>
       </div>
     </main>
