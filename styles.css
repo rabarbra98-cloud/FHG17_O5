@@ -93,3 +93,22 @@
   min-height: 2rem;
   border-radius: 8px;
 }
+
+
+@media (max-width:600px) {
+  #cardForm {
+    grid-template-columns: 100%;
+  }
+  #cardSection {
+    grid-template-columns: 50dvw 50dvw;
+  }
+}
+
+@media (max-width:426px) {
+  #cardForm {
+    grid-template-columns: 100%;
+  }
+  #cardSection {
+    grid-template-columns: 100%;
+  }
+}
