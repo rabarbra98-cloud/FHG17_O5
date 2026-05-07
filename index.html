@@ -31,7 +31,7 @@
               class="inputForm"
               placeholder="4">
           </div>
-          <div class="inputWrapper">
+          <div class="inputWrapper cardImg">
             <label for="imgInput">Lim inn en bildelenke</label>
             <input 
               type="text"
@@ -68,30 +68,14 @@
           </div>
         </form>
         <button type="submit" id="submitButton">Lag kort</button>
+        <p id="inputError" class="displayNone">Ugyldig lenke. Vennligst bruk en gyldig .png, .jpg, .jpeg, eller .gif lenke.</p>
       </section>
       <div id="cardSection">
-        <div class="card">
-          <div class="cardHeader">
-            <p class="cardTitle flexCenter">Example</p>
-            <p class="cardCost flexCenter">X</p>
-          </div>
-          <img class="cardImg" src="example.jpg" alt="" />
-          <p class="cardDescription">
-            Lorem ipsum dolor sit amet, consectetur adipisicing elit.
-            Repellendus rem est expedita, error a incidunt obcaecati sunt quo
-            harum voluptatem dolor ex. Illo eveniet eum soluta veniam eligendi
-            nemo. Totam.
-          </p>
-          <div class="cardStatLine">
-            <p class="cardAtk flexCenter">Y</p>
-            <button class="deleteButton" id="deleteExample">Delete</button>
-            <p class="cardHP flexCenter">Z</p>
-          </div>
-
-        </div>
-        
-        </div>
       </div>
     </main>
+    <footer class="flexCenter">
+      <button class="footerButton">Vis alle kortdata:</button>
+      <ul class="listContainer displayNone"></ul>
+    </footer>
   </body>
 </html>

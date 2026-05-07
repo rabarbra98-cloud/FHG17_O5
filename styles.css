@@ -1,3 +1,10 @@
+:root {
+  --cardBG: #606c38;
+  --cardTextBox: #dda15e;
+  --backgroundDefault: #fefae0;
+  --formBackground: #283618
+}
+
 .flexCenter {
   display: flex;
   justify-content: center;
@@ -6,6 +13,7 @@
 
 .hero {
   flex-direction: column;
+  background-color: var(--formBackground);
 }
 
 #submitButton {
@@ -26,11 +34,21 @@
   margin: 1rem;
 }
 
+#inputError {
+  color: red;
+  font-size: 1.5rem;
+}
+
+.displayNone {
+  display:none;
+}
 
 #cardSection {
   display: grid;
   align-items: center;
   grid-template-columns: 33dvw 33dvw 33dvw;
+  background-color: var(--backgroundDefault);
+  
 }
 
 .card {
@@ -40,17 +58,20 @@
   max-height: 60dvh;
   margin-top: 5rem;
   margin-bottom: 5rem;
-  background-color: #7676ca;
+  background-color: var(--cardBG);
+  border: outset gold 4px;
+  border-radius: 3px;
 }
 
 .cardHeader {
   display: flex;
   justify-content: space-around;
+
 }
 
 .cardTitle {
   min-width: 70%;
-  background-color: beige;
+  background-color: var(--cardTextBox);
 }
 
 .cardCost {
@@ -65,10 +86,11 @@
   justify-self: center;
   max-width: 90%;
   max-height: 30dvh;
+  background-color: var(--cardTextBox);
 }
 
 .cardDescription {
-  background-color: beige;
+  background-color: var(--cardTextBox);
   display: flex;
   justify-self: center;
   text-align: center;
@@ -93,6 +115,7 @@
   min-height: 2rem;
   border-radius: 8px;
 }
+
 
 
 @media (max-width:600px) {
